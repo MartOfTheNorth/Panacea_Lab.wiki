@@ -2,7 +2,7 @@
 Let's our journey be shared.
 
 
-# This section is for Machine Learning research paper collections.
+# This section is for Machine Learning research paper collections. (IEEE/ACM)
 
 1. LSTM: A Search Space Odyssey. 
 Greff et al. 
