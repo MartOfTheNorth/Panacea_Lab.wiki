@@ -25,3 +25,5 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5070523/
 5. Banda, Juan M., Yoni Halpern, David Sontag, and Nigam H. Shah. 2017. “Electronic Phenotyping with APHRODITE and the Observational Health Sciences and Informatics (OHDSI) Data Network.” AMIA Joint Summits on Translational Science Proceedings. AMIA Joint Summits on Translational Science 2017 (July): 48–57. 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5543379/
 
+6. D. Janka, F. Lenders, S. Wang, A. Cohen, and N. Li, “Detecting and locating patterns in time series using machine learning,” Control Eng. Pract., vol. 93, p. 104169, Dec. 2019.
+https://www.sciencedirect.com/science/article/pii/S0967066119301601
